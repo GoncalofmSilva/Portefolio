@@ -4,8 +4,123 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Gonçalo Silva · Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Full Stack Developer em Node.js e TypeScript, com 3 anos e meio de experiência em QA. Projetos, experiência e contacto."
+    />
   </head>
-  <body>
+  <body class="flex min-h-dvh flex-col">
+    <a
+      href="#main"
+      class="sr-only rounded-control bg-accent px-4 py-3 text-on-accent focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50"
+      data-i18n="a11y.skipToContent"
+      >Saltar para o conteúdo</a
+    >
+
+    <!-- Navegação: SCRUM-62 -->
+    <header class="border-b border-border">
+      <div
+        class="mx-auto flex h-16 max-w-page items-center justify-between px-gutter lg:h-18"
+      >
+        <a href="#top" class="text-lg font-medium tracking-tight no-underline"
+          >Gonçalo Silva</a
+        >
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1" class="flex-1 focus:outline-none">
+      <!-- Hero -->
+      <section
+        id="top"
+        aria-labelledby="hero-title"
+        class="mx-auto max-w-page px-gutter pt-24 pb-section lg:pt-32"
+      >
+        <p class="mb-6 flex items-center gap-2.5 text-muted">
+          <span aria-hidden="true" class="size-2 rounded-full bg-accent"></span>
+          <span data-i18n="hero.status"
+            >Disponível para trabalho, freelance e estágios</span
+          >
+        </p>
+        <h1
+          id="hero-title"
+          class="max-w-[14ch] text-display font-normal"
+          data-i18n="hero.title"
+        >
+          Full stack com olhos de QA.
+        </h1>
+        <p class="mt-8 max-w-prose text-lg text-muted" data-i18n="hero.bio">
+          Três anos e meio a testar software antes de o escrever. Hoje construo
+          APIs em Node.js e interfaces em TypeScript, a pensar em como cada
+          parte se pode partir.
+        </p>
+      </section>
+
+      <section
+        id="about"
+        aria-labelledby="about-title"
+        class="mx-auto max-w-page border-t border-border px-gutter py-section"
+      >
+        <h2 id="about-title" class="text-2xl" data-i18n="about.title">Sobre</h2>
+      </section>
+
+      <section
+        id="projects"
+        aria-labelledby="projects-title"
+        class="mx-auto max-w-page border-t border-border px-gutter py-section"
+      >
+        <h2 id="projects-title" class="text-2xl" data-i18n="projects.title">
+          Projetos
+        </h2>
+      </section>
+
+      <section
+        id="stack"
+        aria-labelledby="stack-title"
+        class="mx-auto max-w-page border-t border-border px-gutter py-section"
+      >
+        <h2 id="stack-title" class="text-2xl" data-i18n="stack.title">Stack</h2>
+      </section>
+
+      <section
+        id="experience"
+        aria-labelledby="experience-title"
+        class="mx-auto max-w-page border-t border-border px-gutter py-section"
+      >
+        <h2 id="experience-title" class="text-2xl" data-i18n="experience.title">
+          Experiência
+        </h2>
+      </section>
+
+      <section
+        id="education"
+        aria-labelledby="education-title"
+        class="mx-auto max-w-page border-t border-border px-gutter py-section"
+      >
+        <h2 id="education-title" class="text-2xl" data-i18n="education.title">
+          Formação e certificações
+        </h2>
+      </section>
+
+      <section
+        id="contact"
+        aria-labelledby="contact-title"
+        class="mx-auto max-w-page border-t border-border px-gutter py-section"
+      >
+        <h2 id="contact-title" class="text-2xl" data-i18n="contact.title">
+          Contacto
+        </h2>
+      </section>
+    </main>
+
+    <footer class="border-t border-border">
+      <div
+        class="mx-auto flex max-w-page flex-wrap items-center justify-between gap-4 px-gutter py-8 text-sm text-muted"
+      >
+        <p>© 2026 Gonçalo Silva</p>
+        <p data-i18n="footer.made">Feito em Portugal</p>
+      </div>
+    </footer>
+
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
