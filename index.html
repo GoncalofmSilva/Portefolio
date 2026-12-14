@@ -17,16 +17,220 @@
       >Saltar para o conteúdo</a
     >
 
-    <!-- Navegação: SCRUM-62 -->
-    <header class="border-b border-border">
+    <header
+      class="sticky top-0 z-40 border-b border-border bg-bg/90 backdrop-blur-sm"
+    >
       <div
-        class="mx-auto flex h-16 max-w-page items-center justify-between px-gutter lg:h-18"
+        class="mx-auto flex h-16 max-w-page items-center justify-between gap-6 px-gutter"
       >
         <a href="#top" class="text-lg font-medium tracking-tight no-underline"
           >Gonçalo Silva</a
         >
+
+        <!-- Desktop -->
+        <nav
+          aria-label="Principal"
+          data-i18n-aria-label="nav.label"
+          class="hidden lg:block"
+        >
+          <ul class="flex items-center gap-8">
+            <li>
+              <a href="#projects" class="nav-link" data-i18n="nav.projects"
+                >Projetos</a
+              >
+            </li>
+            <li>
+              <a href="#about" class="nav-link" data-i18n="nav.about">Sobre</a>
+            </li>
+            <li>
+              <a href="#experience" class="nav-link" data-i18n="nav.experience"
+                >Experiência</a
+              >
+            </li>
+            <li>
+              <a href="#contact" class="nav-link" data-i18n="nav.contact"
+                >Contacto</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <div class="hidden items-center gap-5 lg:flex">
+          <div
+            class="flex items-center gap-1.5 text-sm"
+            role="group"
+            aria-label="Idioma"
+            data-i18n-aria-label="lang.label"
+          >
+            <button
+              type="button"
+              class="lang-btn"
+              data-lang="pt"
+              aria-pressed="true"
+              lang="pt"
+              aria-label="Português"
+            >
+              PT
+            </button>
+            <span aria-hidden="true" class="text-subtle">/</span>
+            <button
+              type="button"
+              class="lang-btn"
+              data-lang="en"
+              aria-pressed="false"
+              lang="en"
+              aria-label="English"
+            >
+              EN
+            </button>
+          </div>
+
+          <button
+            type="button"
+            class="theme-toggle"
+            data-theme-toggle
+            aria-label="Mudar para tema escuro"
+            data-i18n-aria-label="theme.toDark"
+          >
+            <svg
+              class="size-5 dark:hidden"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              aria-hidden="true"
+            >
+              <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" />
+            </svg>
+            <svg
+              class="hidden size-5 dark:block"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
+              />
+            </svg>
+          </button>
+
+          <a
+            href="/Gonçalo-CV.pdf"
+            download="Gonçalo-CV.pdf"
+            class="btn-cv"
+            data-i18n="nav.cv"
+            >Descarregar CV</a
+          >
+        </div>
+
+        <!-- Mobile -->
+        <button
+          type="button"
+          popovertarget="mobile-menu"
+          aria-controls="mobile-menu"
+          class="rounded-control border border-border-strong px-3.5 py-1.5 text-sm lg:hidden"
+          data-i18n="nav.menu"
+        >
+          Menu
+        </button>
       </div>
     </header>
+
+    <div
+      id="mobile-menu"
+      popover
+      aria-label="Menu"
+      data-i18n-aria-label="nav.menu"
+      class="m-0 h-dvh max-h-none w-full max-w-none border-0 bg-bg p-0 text-fg lg:hidden"
+    >
+      <div class="flex h-full flex-col px-gutter pb-10">
+        <div
+          class="flex h-16 items-center justify-between border-b border-border"
+        >
+          <span class="text-lg font-medium tracking-tight">Gonçalo Silva</span>
+          <button
+            type="button"
+            popovertarget="mobile-menu"
+            popovertargetaction="hide"
+            class="rounded-control border border-border-strong px-3.5 py-1.5 text-sm"
+            data-i18n="nav.close"
+          >
+            Fechar
+          </button>
+        </div>
+
+        <nav
+          aria-label="Principal"
+          data-i18n-aria-label="nav.label"
+          class="mt-10"
+        >
+          <ul class="flex flex-col gap-5 text-3xl">
+            <li>
+              <a href="#projects" class="mobile-link" data-i18n="nav.projects"
+                >Projetos</a
+              >
+            </li>
+            <li>
+              <a href="#about" class="mobile-link" data-i18n="nav.about"
+                >Sobre</a
+              >
+            </li>
+            <li>
+              <a
+                href="#experience"
+                class="mobile-link"
+                data-i18n="nav.experience"
+                >Experiência</a
+              >
+            </li>
+            <li>
+              <a href="#contact" class="mobile-link" data-i18n="nav.contact"
+                >Contacto</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <div class="mt-auto flex flex-col gap-6">
+          <div
+            class="flex items-center gap-3"
+            role="group"
+            aria-label="Idioma"
+            data-i18n-aria-label="lang.label"
+          >
+            <button
+              type="button"
+              class="lang-btn"
+              data-lang="pt"
+              aria-pressed="true"
+              lang="pt"
+            >
+              Português
+            </button>
+            <span aria-hidden="true" class="text-subtle">|</span>
+            <button
+              type="button"
+              class="lang-btn"
+              data-lang="en"
+              aria-pressed="false"
+              lang="en"
+            >
+              English
+            </button>
+          </div>
+          <a
+            href="/Gonçalo-CV.pdf"
+            download="Gonçalo-CV.pdf"
+            class="btn-cv justify-center py-3"
+            data-i18n="nav.cv"
+            >Descarregar CV</a
+          >
+        </div>
+      </div>
+    </div>
 
     <main id="main" tabindex="-1" class="flex-1 focus:outline-none">
       <!-- Hero -->

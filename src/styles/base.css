@@ -107,3 +107,26 @@ body::before {
     display: none;
   }
 }
+
+/* Navegação (SCRUM-62) */
+@layer components {
+  .nav-link {
+    @apply text-muted no-underline underline-offset-8 transition-colors duration-(--duration-fast) hover:text-fg aria-[current=true]:text-fg aria-[current=true]:underline aria-[current=true]:decoration-accent aria-[current=true]:decoration-2;
+  }
+  .mobile-link {
+    @apply flex items-center gap-4 no-underline;
+  }
+  .mobile-link[aria-current="true"]::before {
+    content: "";
+    @apply size-2.5 rounded-full bg-accent;
+  }
+  .lang-btn {
+    @apply cursor-pointer text-subtle transition-colors duration-(--duration-fast) hover:text-fg aria-pressed:text-fg aria-pressed:underline aria-pressed:decoration-accent aria-pressed:decoration-2 aria-pressed:underline-offset-4;
+  }
+  .theme-toggle {
+    @apply grid size-9 cursor-pointer place-items-center rounded-control text-muted transition-colors duration-(--duration-fast) hover:bg-surface hover:text-fg;
+  }
+  .btn-cv {
+    @apply inline-flex items-center rounded-control bg-accent px-4 py-2 text-sm font-medium text-on-accent no-underline transition-opacity duration-(--duration-fast) hover:opacity-90;
+  }
+}
