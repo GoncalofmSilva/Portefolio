@@ -1,0 +1,10 @@
+/* Ponto de entrada dos estilos: fontes, Tailwind, tokens e estilos base. */
+
+/* Fontes servidas a partir do próprio site (sem pedidos ao Google Fonts). */
+@import "@fontsource-variable/newsreader/opsz.css";
+@import "@fontsource-variable/newsreader/opsz-italic.css";
+@import "@fontsource-variable/jetbrains-mono";
+
+@import "tailwindcss";
+@import "./tokens.css";
+@import "./base.css";
